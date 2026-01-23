@@ -1,0 +1,9 @@
+[Unit]
+Description=Wake-on-LAN enable for enp6s0
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/ethtool -s enp6s0 wol g
+
+[Install]
+WantedBy=multi-user.target
